@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="module_description">拦截 Edge 与 Chrome 下载 APK 时的“文件可能有害”对话框并自动确认下载</string>
+</resources>

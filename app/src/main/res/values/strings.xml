@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="app_name" translatable="false">EdgeApkDownYes</string>
+    <string name="module_description">Suppress Edge and Chrome harmful-APK download dialogs and auto-accept downloads</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <!-- Material Design 3 Blue Tonal Palette (Primary90 / Primary30) -->
+    <color name="ic_launcher_background">#D3E3FD</color>
+    <color name="ic_launcher_foreground">#0842A0</color>
+</resources>
